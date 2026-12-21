@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>게임 아케이드</title>
 <meta name="description" content="휴대폰에서 바로 해볼 수 있는 게임 프로토타입 모음">
+<meta name="claude:search" content="직접 만든 모바일 웹 게임들을 카드로 모아 둔 게임 아케이드 목록 페이지. 플레이 화면 썸네일과 소개를 보고 플레이 버튼을 누르면 바로 실행된다. 도트 농장 시뮬레이션 구름밭과 로그라이트 액션 RPG 등불 원정대가 들어 있다. 미니 게임 포털, 게임 갤러리.">
 <style>
 @font-face{font-family:G11B;src:url(lantern/fonts/Galmuri11-Bold.woff2) format('woff2');font-display:swap}
 @font-face{font-family:G11;src:url(lantern/fonts/Galmuri11.woff2) format('woff2');font-display:swap}
@@ -53,9 +54,9 @@ footer{margin-top:36px;color:var(--mute);font-size:13px}
 {
 /* ── 게임 목록: 새 게임은 여기에 한 항목만 추가하면 됩니다 ── */
 const GAMES=[
-  {href:'lantern/',thumb:'assets/lantern.png',title:'등불 원정대',genre:'액션 RPG',time:'약 4분',added:'2026-12-21',
+  {href:'lantern/index.html',thumb:'assets/lantern.png',title:'등불 원정대',genre:'액션 RPG',time:'약 4분',added:'2026-12-21',
    desc:'어두운 심연을 등불 하나로 내려가는 로그라이트. 드래그로 피하고, 멈추면 자동 공격. 레벨업마다 스킬을 골라 보스를 잡자.',tags:['한 손','보스 2마리']},
-  {href:'farm/',thumb:'assets/farm.png',title:'구름밭',genre:'농장 시뮬레이션',time:'약 1분',added:'2026-12-21',
+  {href:'farm/index.html',thumb:'assets/farm.png',title:'구름밭',genre:'농장 시뮬레이션',time:'약 1분',added:'2026-12-21',
    desc:'하늘 위 작은 섬 도트 농장. 쓱 문질러 밭을 갈고 심고 물 주고, 동물 손님의 주문을 배달하자.',tags:['힐링','도트']},
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

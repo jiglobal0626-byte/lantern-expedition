@@ -373,7 +373,7 @@ function intro(){
   modal(`<div class="logo"><img class="s" src="${url('spirit')}" width="56" height="44" alt=""><img class="s" src="${url('turnip')}" width="48" height="48" alt=""></div>
   <h1>구름밭</h1><p>하늘 위 작은 섬에서 시작하는 나만의 농장</p>
   <p class="note">1분 데모 · 해가 질 때까지 첫 주문을 끝내보세요</p>
-  <button class="btn" id="go" style="width:100%">시작하기</button><a href="../" class="note" style="color:inherit">← 게임 목록</a>`);
+  <button class="btn" id="go" style="width:100%">시작하기</button><a href="../index.html" class="note" style="color:inherit">← 게임 목록</a>`);
   $('go').onclick=()=>{S.started=true;audio();closeModal();$('order').classList.remove('out');SFX.plant();step();};
 }
 function end(){
@@ -381,7 +381,7 @@ function end(){
   modal(`<h2>1일차가 저물었어요</h2><p>구름밭에 노을이 내려앉았어요.</p>
   <div class="stats"><span>수확 <b>${S.stats.harvested}</b></span><span>배달 <b>${S.stats.delivered}</b></span><span>번 코인 <b>${S.stats.earned}</b></span><span>레벨 <b>${S.lv}</b></span></div>
   <p class="note">정식 버전에서는 밤 사이 작물이 자라고, 아침에 새 손님이 찾아와요.</p>
-  <div class="row"><button class="btn y" id="again">처음부터</button><button class="btn" id="cont">계속 놀기</button></div><a href="../" class="note" style="color:inherit">← 게임 목록</a>`);
+  <div class="row"><button class="btn y" id="again">처음부터</button><button class="btn" id="cont">계속 놀기</button></div><a href="../index.html" class="note" style="color:inherit">← 게임 목록</a>`);
   $('again').onclick=()=>{S=fresh();farmer.x=farmer.tx=FX-8;farmer.y=farmer.ty=FY+20;ui();intro();};
   $('cont').onclick=()=>{S.free=true;closeModal();};
 }
